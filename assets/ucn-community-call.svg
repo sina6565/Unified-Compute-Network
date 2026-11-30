@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071525"/><stop offset="1" stop-color="#173d4c"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#38e0d2"/><stop offset="1" stop-color="#b4a0ff"/></linearGradient></defs><rect width="1200" height="630" rx="34" fill="url(#bg)"/>
+<g fill="none" stroke="#2d6670" stroke-width="3"><circle cx="850" cy="300" r="190"/><circle cx="850" cy="300" r="125"/><circle cx="850" cy="300" r="60"/></g>
+<g fill="#102c42" stroke="url(#a)" stroke-width="5"><circle cx="850" cy="110" r="32"/><circle cx="1040" cy="300" r="32"/><circle cx="850" cy="490" r="32"/><circle cx="660" cy="300" r="32"/><circle cx="985" cy="165" r="27"/><circle cx="715" cy="435" r="27"/></g>
+<g fill="#fff" font-family="Arial,sans-serif"><text x="80" y="120" font-size="25" letter-spacing="5" fill="#8ed4d0">BUILD WITH THE COMMUNITY</text><text x="80" y="245" font-size="70" font-weight="700">YOUR IDEAS</text><text x="80" y="325" font-size="70" font-weight="700">SHAPE UCN.</text><text x="82" y="400" font-size="28" fill="#b8d2de">Developers • Providers • Researchers • Users</text><text x="82" y="550" font-size="25" fill="#55e7d9">Review the design. Challenge assumptions. Contribute code.</text></g>
+</svg>
