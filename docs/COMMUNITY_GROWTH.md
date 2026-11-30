@@ -49,3 +49,9 @@ Scheduled publishing should create a draft or publish only to the approved UCN c
 ## Success measures
 
 Track substantive replies, first-time contributors, accepted issues/PRs, provider adapter proposals, completed security fixes, and returning participants. Do not optimize for raw comment volume alone.
+
+## Repository automation
+
+The repository includes a scheduled GitHub Actions publisher at `.github/workflows/ucn-community-updates.yml`. It publishes one distinct update to the Community Hub issue at approximately 08:00, 15:00, and 19:00 Asia/Tehran time, using repository-hosted SVG visuals and a rotating editorial calendar. A date/slot marker prevents duplicate publication if a scheduled job is retried.
+
+The workflow uses the repository-provided `GITHUB_TOKEN`; no external API key or paid posting service is required. GitHub Actions must be enabled for the repository, and scheduled runs may be delayed by GitHub. The workflow can also be started manually from the Actions tab.
