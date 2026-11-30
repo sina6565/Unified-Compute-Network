@@ -1,0 +1,34 @@
+name: UCN Community Updates
+
+on:
+  schedule:
+    # Asia/Tehran: approximately 08:00, 15:00, and 19:00 (UTC+03:30).
+    - cron: "30 4 * * *"
+    - cron: "30 11 * * *"
+    - cron: "30 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: ucn-community-updates
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Publish one useful community update
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          UCN_COMMUNITY_ISSUE: "6"
+        run: node scripts/publish-community-update.mjs
