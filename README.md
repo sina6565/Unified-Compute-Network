@@ -145,3 +145,13 @@ See [provider status and validation](docs/PROVIDER_STATUS.md) and [architecture 
 The next architecture should not be decided behind closed doors. Open an issue with your proposal, challenge the assumptions in this README, and help the community define a network that is useful, fair, interoperable, and sustainable.
 
 **UCN starts with an initiative from SINA AI STUDIO. Its future should be shaped by the people who build it, provide resources to it, and use it.**
+
+
+## Secure, community-operated compute network
+
+UCN is also exploring an owner-consented network of Ollama and other compute nodes. The security design separates public exposure observations from enrollment: discovering a public endpoint never grants permission to access or enroll it. Nodes join only after an owner-controlled installation, explicit consent, identity verification, and policy setup.
+
+- [Secure Compute Network architecture](docs/SECURE_COMPUTE_NETWORK.md)
+- [Community engagement plan](docs/COMMUNITY_GROWTH.md)
+
+These are design and community-review documents. Exposure monitoring, owner notification, Guard installation, node enrollment, and production routing are not yet represented as completed capabilities.
